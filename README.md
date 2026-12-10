@@ -1,105 +1,25 @@
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:6C63FF,100:00D4FF&text=Seema%20Yadav&fontAlign=50&fontAlignY=38&fontSize=55&fontColor=ffffff"/>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:111827,45:312e81,100:0891b2&text=Hi,%20I'm%20Seema%20Yadav%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20in%20progress%20%E2%80%A2%20Building%20for%20the%20real%20world&descAlignY=59&descSize=16" alt="Hi, I'm Seema Yadav" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&center=true&width=900&lines=Aspiring+Software+Developer;B.Tech+IT+Student+%40+AKGEC;C%2B%2B+%7C+DSA+%7C+MERN+Stack;Building+Real+World+Projects;Open+Source+Enthusiast"/>
-</p>
+[![Typing intro](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=650&lines=B.Tech+IT+%40+AKGEC;Learning+DSA+%2B+MERN;Turning+ideas+into+useful+projects)](https://github.com/seema0323)
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/seema-yadav-a55910358">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://seema0323-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="mailto:yadavseema0323@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+[![Portfolio](https://img.shields.io/badge/Explore%20my%20portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://seema0323-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seema-yadav-a55910358)
+[![Email](https://img.shields.io/badge/Send%20me%20an%20email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yadavseema0323@gmail.com)
+
+<br/>
+
+<a href="#about-me">About</a> &nbsp;•&nbsp;
+<a href="#featured-projects">Projects</a> &nbsp;•&nbsp;
+<a href="#toolbox">Toolbox</a> &nbsp;•&nbsp;
+<a href="#github-activity">GitHub activity</a>
+
+</div>
 
 ---
 
-### 🚀 About Me
+<a id="about-me"></a>
+## 👩‍💻 About me
 
-- 🎓 B.Tech IT @ AKGEC
-- 💻 Aspiring Software Developer
-- 🌱 Learning DSA, React, MERN / Full Stack
-- 💼 Web Development Intern @ InAmigos Foundation
-- 🎯 Goal: Product-based Software Engineer
-- 📫 Reach me: yadavseema0323@gmail.com
-
----
-
-### 🌐 Connect
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/seema-yadav-a55910358" target="_blank">LinkedIn</a> •
-  <a href="https://seema0323-portfolio.netlify.app/" target="_blank">Portfolio</a> •
-  <a href="mailto:yadavseema0323@gmail.com">Email</a>
-</p>
-
----
-
-### 🛠 Tech Stack
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,java,html,css,js,react,nodejs,express,mongodb,tailwind,git,github,vscode" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=seema0323&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seema0323&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=seema0323&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seema0323&theme=tokyo-night&hide_border=true" />
-</p>
-
----
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/seema0323/seema0323/output/github-contribution-grid-snake-dark.svg" />
-</p>
-
-> ⚠️ The snake animation is **not** a static image link — it needs a small GitHub Actions workflow running in your profile repo to generate it. Setup steps are below.
-
----
-
-### 🚀 Featured Projects
-
-- 🧠 **AI Public Complaint Duplicate Detector**
-- 📊 **Student Dashboard**
-- 🌐 **Portfolio Website**
-- 📚 **DSA in C++**
-- ⚛️ **React Projects**
-
----
-
-### 🏆 Achievements
-
-- 🌱 Open Source Learner
-- 🔥 Consistent DSA Practice
-- 🏗️ Building Real World Projects
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=seema0323&color=6C63FF&style=flat" alt="profile views"/>
-</p>
-
+I'm a B.Tech IT student at **AKGEC**, learning by building and sharing projects. I'm currently focused on **DSA, React, and full-stack development** and working toward becoming a product-focused software engineer.
