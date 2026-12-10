@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330" role="img" aria-labelledby="title desc">
+  <title id="title">Seema Yadav — build, learn, repeat</title>
+  <desc id="desc">A dark navy portfolio banner introducing Seema Yadav as a B.Tech IT student and aspiring software developer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset=".55" stop-color="#111b34"/><stop offset="1" stop-color="#162b42"/></linearGradient>
+    <linearGradient id="line" x1="0" x2="1"><stop stop-color="#2dd4bf"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#14b8a6" stop-opacity=".25"/><stop offset="1" stop-color="#14b8a6" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1000" height="330" rx="26" fill="url(#bg)"/>
+  <circle cx="850" cy="115" r="190" fill="url(#glow)"/>
+  <path d="M0 282C180 230 308 355 505 289s302-69 495-18v59H0z" fill="#0a1325" opacity=".72"/>
+  <path d="M0 295c200-68 325 65 520-2s324-63 480-18" fill="none" stroke="url(#line)" stroke-width="2" opacity=".72"/>
+  <g fill="#dbeafe" opacity=".52"><circle cx="772" cy="73" r="2"/><circle cx="909" cy="205" r="2"/><circle cx="697" cy="187" r="1.5"/><circle cx="944" cy="101" r="1.5"/></g>
+  <rect x="58" y="52" width="54" height="4" rx="2" fill="#2dd4bf"/>
+  <text x="58" y="105" fill="#a5f3e8" font-family="Segoe UI,Arial,sans-serif" font-size="15" letter-spacing="4">BUILD · LEARN · REPEAT</text>
+  <text x="54" y="177" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="58" font-weight="700">Hi, I'm Seema.</text>
+  <text x="58" y="220" fill="#cbd5e1" font-family="Segoe UI,Arial,sans-serif" font-size="21">B.Tech IT student · aspiring software developer</text>
+  <text x="58" y="258" fill="#94a3b8" font-family="Segoe UI,Arial,sans-serif" font-size="15">Curious about DSA, thoughtful interfaces, and full-stack web.</text>
+  <g transform="translate(825 108)"><circle r="74" fill="#101b31" stroke="#2dd4bf" stroke-opacity=".6" stroke-width="2"/><circle r="59" fill="none" stroke="#8b5cf6" stroke-opacity=".7" stroke-width="1.5" stroke-dasharray="4 7"/><text x="0" y="13" text-anchor="middle" fill="#f8fafc" font-family="Segoe UI,Arial,sans-serif" font-size="48" font-weight="700">SY</text><circle cx="55" cy="-47" r="7" fill="#2dd4bf"/><circle cx="-65" cy="29" r="5" fill="#a78bfa"/></g>
+  <text x="825" y="216" text-anchor="middle" fill="#a5f3e8" font-family="Segoe UI,Arial,sans-serif" font-size="12" letter-spacing="2">AKGEC · IT</text>
+</svg>
