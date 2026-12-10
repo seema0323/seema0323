@@ -1,129 +1,158 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:111827,45:312e81,100:0891b2&text=Hi,%20I'm%20Seema%20Yadav%20%F0%9F%91%8B&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Developer%20in%20progress%20%E2%80%A2%20Building%20for%20the%20real%20world&descAlignY=59&descSize=16" alt="Hi, I'm Seema Yadav" />
-
-[![Typing intro](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=650&lines=B.Tech+IT+%40+AKGEC;Learning+DSA+%2B+MERN;Turning+ideas+into+useful+projects)](https://github.com/seema0323)
-
-[![Portfolio](https://img.shields.io/badge/Explore%20my%20portfolio-0f172a?style=for-the-badge&logo=vercel&logoColor=white)](https://seema0323-portfolio.netlify.app/)
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seema-yadav-a55910358)
-[![Email](https://img.shields.io/badge/Send%20me%20an%20email-7c3aed?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yadavseema0323@gmail.com)
+<img src="assets/hero.svg" width="100%" alt="Seema Yadav — B.Tech IT student and aspiring software developer" />
 
 <br/>
 
-<a href="#about-me">About</a> &nbsp;•&nbsp;
-<a href="#featured-projects">Projects</a> &nbsp;•&nbsp;
-<a href="#toolbox">Toolbox</a> &nbsp;•&nbsp;
-<a href="#github-activity">GitHub activity</a>
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-Visit%20my%20site-172554?style=for-the-badge&logo=vercel&logoColor=white)](https://seema0323-portfolio.netlify.app/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Let's%20connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seema-yadav-a55910358)
+[![Email](https://img.shields.io/badge/EMAIL-Say%20hello-7C3AED?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yadavseema0323@gmail.com)
+
+<br/><br/>
+
+<a href="#about">ABOUT</a> &nbsp; / &nbsp;
+<a href="#work">PROJECTS</a> &nbsp; / &nbsp;
+<a href="#toolkit">TOOLKIT</a> &nbsp; / &nbsp;
+<a href="#activity">ACTIVITY</a>
 
 </div>
 
 ---
 
-<a id="about-me"></a>
-## 👩‍💻 About me
+<a id="about"></a>
+<img src="assets/about-banner.svg" width="100%" alt="A little about Seema" />
 
-I'm a B.Tech IT student at **AKGEC**, learning by building and sharing projects. I'm currently focused on **DSA, React, and full-stack development** and working toward becoming a product-focused software engineer.
+### Hey, I'm Seema 👋
+
+I'm a **B.Tech Information Technology student at AKGEC** who likes learning by making things. I'm building my foundation in **DSA and full-stack web development**, one project and one problem at a time.
+
+| 🎓 Learning | 💼 Experience | 🎯 Next step |
+|:--|:--|:--|
+| B.Tech IT · AKGEC | Web Development Intern · InAmigos Foundation | Grow into a product-focused software engineer |
 
 <details>
-<summary><b>More about my journey</b></summary>
+<summary><b>What I enjoy learning</b></summary>
 <br/>
 
-- 💼 Web Development Intern at InAmigos Foundation
-- 🌱 Exploring the MERN stack and stronger problem-solving habits
-- 🧩 I enjoy turning practical problems into clean, usable interfaces
-- 📬 <a href="mailto:yadavseema0323@gmail.com">Say hello</a>
+- Making useful, clear web experiences
+- Understanding how a web app connects from interface to backend
+- Practising problem-solving with C++ and DSA
+- Turning an idea into something people can explore
 
 </details>
 
-<a id="featured-projects"></a>
-## 🚀 Featured projects
+---
 
-Pick a project to explore its code:
+<a id="work"></a>
+<img src="assets/work-banner.svg" width="100%" alt="Selected work — projects to explore" />
+
+These are a few stops in my build-and-learn journey. Open a project to see its code.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🧾 ProofFlow AI
-Tools for spotting duplicate public complaints.
+#### 01 / ProofFlow AI
+An AI-focused project exploring duplicate detection for public complaints.
 
-[**Open repository →**](https://github.com/seema0323/proof-flow-ai)
+
+tags: AI · JavaScript
+
+[Explore the project ↗](https://github.com/seema0323/proof-flow-ai)
 
 </td>
 <td width="50%" valign="top">
 
-### 📊 Student Dashboard
-A dashboard project built with TypeScript.
+#### 02 / Seema-verse
+An interactive portfolio for sharing my projects, skills, and developer journey.
 
-[**Open repository →**](https://github.com/seema0323/student-dashboard)
+
+tags: Portfolio · TypeScript
+
+[Explore the project ↗](https://github.com/seema0323/seema-verse)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🌌 Seema-verse
-My interactive portfolio and developer journey.
+#### 03 / Student Dashboard
+A dashboard project built with TypeScript.
 
-[**Open repository →**](https://github.com/seema0323/seema-verse)
+
+tags: Dashboard · TypeScript
+
+[Explore the project ↗](https://github.com/seema0323/student-dashboard)
 
 </td>
 <td width="50%" valign="top">
 
-### 🏙️ CivicFix
-A civic-focused web project.
+#### 04 / CivicFix
+A civic-focused project exploring community issue reporting.
 
-[**Open repository →**](https://github.com/seema0323/CivicFix)
+
+tags: Civic tech · Web development
+
+[Explore the project ↗](https://github.com/seema0323/CivicFix)
 
 </td>
 </tr>
 </table>
 
 <details>
-<summary><b>More projects</b></summary>
+<summary><b>More places I've been building</b></summary>
 <br/>
 
 - [AI Interview Platform](https://github.com/seema0323/AI-Interview-Platform)
 - [Cloud Monitor Dashboard](https://github.com/seema0323/Cloud-monitor-dashboard)
-- [Smart Age Calculator](https://github.com/seema0323/smart-age-calculator-pro)
-- [Browse all my repositories](https://github.com/seema0323?tab=repositories)
+- [Smart Age Calculator Pro](https://github.com/seema0323/smart-age-calculator-pro)
+- [All repositories →](https://github.com/seema0323?tab=repositories)
 
 </details>
 
-<a id="toolbox"></a>
-## 🧰 Toolbox
+---
+
+<a id="toolkit"></a>
+<img src="assets/toolkit-banner.svg" width="100%" alt="Tools in my learning toolkit" />
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,java,html,css,js,react,nodejs,express,mongodb,tailwind,git,github,vscode" alt="C++, Java, HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, Tailwind, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=cpp,java,html,css,js,react,nodejs,express,mongodb,tailwind,git,github,vscode" alt="C++, Java, HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, Tailwind CSS, Git, GitHub, and VS Code" />
 </p>
 
 <details>
-<summary><b>What I'm learning now</b></summary>
+<summary><b>How my toolkit is grouped</b></summary>
 <br/>
 
-DSA practice, React, and building full-stack applications with the MERN stack.
+| Explore | Technologies |
+|:--|:--|
+| Programming | C++, Java, JavaScript |
+| Web foundations | HTML, CSS, Tailwind CSS |
+| Frontend | React |
+| Backend and data | Node.js, Express, MongoDB |
+| Everyday tools | Git, GitHub, VS Code |
 
 </details>
 
-<a id="github-activity"></a>
-## 📈 GitHub at a glance
+<img src="assets/learning-strip.svg" width="100%" alt="Currently learning: DSA, React, and full-stack development" />
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=seema0323&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Seema's GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seema0323&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-</p>
+---
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=seema0323&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
-</p>
+<a id="activity"></a>
+<img src="assets/activity-banner.svg" width="100%" alt="A snapshot of my GitHub activity" />
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=seema0323&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats for Seema Yadav" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=seema0323&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages on GitHub" />
+
+</div>
 
 <details>
-<summary><b>See my contribution graph</b></summary>
+<summary><b>Open the contribution map</b></summary>
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seema0323&theme=tokyo-night&hide_border=true" alt="GitHub contribution graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=seema0323&theme=tokyo-night&hide_border=true" width="95%" alt="Seema's GitHub contribution activity graph" />
 </p>
 
 </details>
@@ -132,13 +161,16 @@ DSA practice, React, and building full-stack applications with the MERN stack.
 
 <div align="center">
 
-### Thanks for stopping by 👋
+<img src="assets/hello-footer.svg" width="100%" alt="Have an idea or want to collaborate? Say hello" />
 
-<a href="https://github.com/seema0323?tab=repositories">Browse my repositories</a> &nbsp;•&nbsp;
-<a href="https://seema0323-portfolio.netlify.app/">Visit my portfolio</a>
+<br/>
+
+[PORTFOLIO](https://seema0323-portfolio.netlify.app/) &nbsp; · &nbsp;
+[LINKEDIN](https://www.linkedin.com/in/seema-yadav-a55910358) &nbsp; · &nbsp;
+[EMAIL](mailto:yadavseema0323@gmail.com)
 
 <br/><br/>
 
-![Profile views](https://komarev.com/ghpvc/?username=seema0323&color=0891b2&style=flat-square&label=PROFILE+VIEWS)
+![Profile views](https://komarev.com/ghpvc/?username=seema0323&color=14b8a6&style=flat-square&label=VISITORS)
 
 </div>
